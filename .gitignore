@@ -1,0 +1,11 @@
+build/ 
+.dart_tool/ 
+.pub-cache/ 
+.pub/ 
+*.iml 
+android/.gradle/ 
+android/local.properties 
+android/key.properties 
+.idea/ 
+.vscode/ 
+*.log
